@@ -1,0 +1,38 @@
+﻿<Window x:Class="OrderCalculation.DetailsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Детали заказа" Height="280" Width="300"
+        WindowStartupLocation="Manual"
+        ResizeMode="NoResize">
+
+    <Border Background="#F5F7FA" Padding="20">
+        <StackPanel>
+            <TextBlock Text="📋 Выбранные позиции"
+                       FontSize="15" FontWeight="Bold"
+                       Foreground="#2C3E50"
+                       Margin="0,0,0,12"/>
+
+            <Border Background="White" BorderBrush="#DDE3EC"
+                    BorderThickness="1" CornerRadius="6"
+                    Padding="10" Margin="0,0,0,12">
+                <ListBox x:Name="ItemsListBox"
+                         BorderThickness="0"
+                         FontSize="13"
+                         Background="Transparent"
+                         MinHeight="80"/>
+            </Border>
+
+            <TextBlock x:Name="TotalLabel"
+                       FontSize="14" FontWeight="Bold"
+                       Foreground="#27AE60"
+                       HorizontalAlignment="Right"/>
+
+            <TextBlock Text="(Немодальное окно — заказ продолжает работать)"
+                       FontSize="10" Foreground="#AAB0B8"
+                       TextWrapping="Wrap"
+                       Margin="0,10,0,0"/>
+        </StackPanel>
+    </Border>
+</Window>
+
+
